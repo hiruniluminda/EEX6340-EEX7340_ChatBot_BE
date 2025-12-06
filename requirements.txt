@@ -1,0 +1,38 @@
+# Flask and web framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+
+# Database
+mysql-connector-python==8.1.0
+
+# JWT and authentication
+PyJWT==2.8.1
+bcrypt==4.1.1
+
+# Machine learning and embeddings
+sentence-transformers==2.2.2
+torch==2.0.1
+torchvision==0.15.2
+torchaudio==2.0.2
+numpy==1.24.3
+faiss-cpu==1.7.4
+
+# LLM and API
+groq==0.4.3
+
+# PDF processing
+PyMuPDF==1.23.8
+
+# Text processing
+nltk==3.8.1
+tiktoken==0.5.2
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Logging and utilities
+requests==2.31.0
+
+# Development
+python-dotenv==1.0.0
+werkzeug==2.3.7
