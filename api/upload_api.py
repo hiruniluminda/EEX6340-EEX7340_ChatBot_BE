@@ -30,10 +30,6 @@ def allowed_file(filename, app):
 def upload_pdf():
     """
     Upload and process PDF file to add to knowledge base.
-    
-    Requires authentication.
-    Accepts: multipart/form-data with 'file' field
-    Returns: Processing status and updated system statistics
     """
     log_api_request('/upload', 'POST', request.remote_addr)
     
@@ -121,10 +117,6 @@ def upload_pdf():
 def upload_batch():
     """
     Upload multiple PDF files for batch processing.
-    
-    Requires authentication.
-    Accepts: multipart/form-data with 'files' field (multiple files)
-    Returns: Processing status for each file
     """
     log_api_request('/upload/batch', 'POST', request.remote_addr)
     
@@ -226,9 +218,6 @@ def upload_batch():
 def upload_status():
     """
     Get upload status and system capabilities.
-    
-    Public endpoint - no authentication required.
-    Returns: Upload configuration and system readiness
     """
     log_api_request('/upload/status', 'GET', request.remote_addr)
     

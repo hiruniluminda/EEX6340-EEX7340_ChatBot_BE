@@ -1,5 +1,5 @@
 """
-JWT authentication utilities for E-commerce Chatbot.
+JWT authentication utilities.
 """
 import jwt
 from datetime import datetime, timedelta

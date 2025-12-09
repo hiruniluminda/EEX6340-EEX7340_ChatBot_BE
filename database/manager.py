@@ -1,5 +1,5 @@
 """
-Database manager for E-commerce Chatbot with user authentication.
+Database manager
 """
 import mysql.connector
 from mysql.connector import Error
@@ -230,7 +230,6 @@ class DatabaseManager:
             logger.error(f"Error fetching user: {e}")
             return None
 
-    # ============ Chat Sessions ============
     
     def create_chat_session(self, user_id: str, session_name: str = None) -> int:
         """Create a new chat session for user."""
@@ -319,7 +318,6 @@ class DatabaseManager:
             logger.error(f"Error deleting chat session: {e}")
             return False
 
-    # ============ Chat Messages ============
     
     def store_chat_message(self, session_id: int, user_id: str, message: str, 
                           response: str = None, response_time_ms: int = None,
@@ -373,7 +371,6 @@ class DatabaseManager:
             logger.error(f"Error getting chat messages: {e}")
             return []
 
-    # ============ Support Documents ============
     
     def store_support_document(self, policy_type: str, title: str, content: str, metadata: dict = None) -> int:
         """Store support policy or FAQ document."""
@@ -414,7 +411,6 @@ class DatabaseManager:
             logger.error(f"Error getting support documents: {e}")
             return []
 
-    # ============ Analytics ============
     
     def log_customer_query(self, query: str, response: str, query_category: str = None,
                           user_id: str = None, response_time_ms: int = None) -> int:

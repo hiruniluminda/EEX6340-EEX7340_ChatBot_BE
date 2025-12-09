@@ -1,5 +1,5 @@
 """
-Flask application factory for E-commerce Customer Support Chatbot.
+Flask application factory for E commerce Customer Support Chatbot.
 """
 from flask import Flask, request
 from flask_cors import CORS

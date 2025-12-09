@@ -71,7 +71,7 @@ class TokenManager:
         # Reserve tokens for system prompt, query, and response
         system_tokens = self.count_tokens(system_prompt)
         query_tokens = self.count_tokens(query)
-        response_buffer = 500  # Reserve for response
+        response_buffer = 500
         
         available_tokens = self.max_context_tokens - system_tokens - query_tokens - response_buffer
         

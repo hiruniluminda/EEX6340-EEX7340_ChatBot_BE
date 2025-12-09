@@ -3520,3 +3520,342 @@ AttributeError: 'VectorRAGSystem' object has no attribute 'get_kb_stats'
 2025-12-06 22:32:47,004 - database.manager - INFO - Database connection closed
 2025-12-06 22:32:47,006 - database.manager - INFO - Database connection closed
 2025-12-06 22:32:47,007 - database.manager - INFO - Database connection closed
+2025-12-09 18:44:06,524 - utils.AuthUtils - INFO - AuthUtils initialized
+2025-12-09 18:44:06,525 - __main__ - INFO - Authentication initialized
+2025-12-09 18:44:06,693 - database.manager - INFO - Connected to MySQL server
+2025-12-09 18:44:06,718 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 18:44:06,738 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 18:44:06,844 - database.manager - INFO - Database tables setup complete
+2025-12-09 18:44:06,845 - __main__ - INFO - Database manager initialized
+2025-12-09 18:44:06,845 - __main__ - INFO - Initializing E-commerce RAG system...
+2025-12-09 18:44:07,477 - core.rag_system - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-09 18:44:07,477 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-09 18:44:26,705 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-09 18:44:26,711 - core.rag_system - INFO - Embedding model loaded with dimension: 384
+2025-12-09 18:44:26,736 - database.manager - INFO - Connected to MySQL server
+2025-12-09 18:44:26,743 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 18:44:26,764 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 18:44:26,799 - database.manager - INFO - Database tables setup complete
+2025-12-09 18:44:26,886 - core.rag_system - INFO - Loaded cached KB with 18 chunks
+2025-12-09 18:44:26,887 - __main__ - INFO - RAG system initialized successfully
+2025-12-09 18:44:26,888 - __main__ - INFO - System stats: {'total_chunks': 18, 'faiss_index_size': 18, 'embedding_dimension': 384, 'embedding_model': 'all-MiniLM-L6-v2', 'llm_model': 'llama-3.1-8b-instant', 'database_connected': True, 'max_context_tokens': 4000, 'system_type': 'E-commerce Customer Support'}
+2025-12-09 18:44:26,909 - __main__ - INFO - Registered auth blueprint
+2025-12-09 18:44:26,922 - __main__ - INFO - Registered chat blueprint
+2025-12-09 18:44:26,935 - __main__ - INFO - Registered health blueprint
+2025-12-09 18:44:39,147 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.14.0.2:5000
+2025-12-09 18:44:39,149 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-09 18:44:39,154 - werkzeug - INFO -  * Restarting with stat
+2025-12-09 18:45:02,862 - utils.AuthUtils - INFO - AuthUtils initialized
+2025-12-09 18:45:02,863 - __main__ - INFO - Authentication initialized
+2025-12-09 18:45:02,909 - database.manager - INFO - Connected to MySQL server
+2025-12-09 18:45:02,916 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 18:45:02,935 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 18:45:02,966 - database.manager - INFO - Database tables setup complete
+2025-12-09 18:45:02,967 - __main__ - INFO - Database manager initialized
+2025-12-09 18:45:02,968 - __main__ - INFO - Initializing E-commerce RAG system...
+2025-12-09 18:45:03,607 - core.rag_system - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-09 18:45:03,608 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-09 18:45:20,699 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-09 18:45:20,703 - core.rag_system - INFO - Embedding model loaded with dimension: 384
+2025-12-09 18:45:20,717 - database.manager - INFO - Connected to MySQL server
+2025-12-09 18:45:20,722 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 18:45:20,735 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 18:45:20,765 - database.manager - INFO - Database tables setup complete
+2025-12-09 18:45:20,767 - core.rag_system - INFO - Loaded cached KB with 18 chunks
+2025-12-09 18:45:20,768 - __main__ - INFO - RAG system initialized successfully
+2025-12-09 18:45:20,768 - __main__ - INFO - System stats: {'total_chunks': 18, 'faiss_index_size': 18, 'embedding_dimension': 384, 'embedding_model': 'all-MiniLM-L6-v2', 'llm_model': 'llama-3.1-8b-instant', 'database_connected': True, 'max_context_tokens': 4000, 'system_type': 'E-commerce Customer Support'}
+2025-12-09 18:45:20,786 - __main__ - INFO - Registered auth blueprint
+2025-12-09 18:45:20,798 - __main__ - INFO - Registered chat blueprint
+2025-12-09 18:45:20,802 - __main__ - INFO - Registered health blueprint
+2025-12-09 18:45:20,851 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 18:45:20,882 - werkzeug - INFO -  * Debugger PIN: 596-190-815
+2025-12-09 18:45:27,548 - __main__ - INFO - OPTIONS /api/auth/login - 127.0.0.1
+2025-12-09 18:45:27,561 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:27] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2025-12-09 18:45:27,808 - __main__ - INFO - POST /api/auth/login - 127.0.0.1
+2025-12-09 18:45:27,809 - utils.response_utils - INFO - POST /login - 127.0.0.1
+2025-12-09 18:45:27,956 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:27] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+2025-12-09 18:45:31,413 - __main__ - INFO - POST /api/auth/login - 127.0.0.1
+2025-12-09 18:45:31,415 - utils.response_utils - INFO - POST /login - 127.0.0.1
+2025-12-09 18:45:31,563 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:31] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+2025-12-09 18:45:38,704 - __main__ - INFO - OPTIONS /api/auth/login - 127.0.0.1
+2025-12-09 18:45:38,721 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:38] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2025-12-09 18:45:38,959 - __main__ - INFO - POST /api/auth/login - 127.0.0.1
+2025-12-09 18:45:38,973 - utils.response_utils - INFO - POST /login - 127.0.0.1
+2025-12-09 18:45:39,294 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:39] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+2025-12-09 18:45:43,036 - __main__ - INFO - POST /api/auth/login - 127.0.0.1
+2025-12-09 18:45:43,049 - utils.response_utils - INFO - POST /login - 127.0.0.1
+2025-12-09 18:45:43,201 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:43] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+2025-12-09 18:45:48,262 - __main__ - INFO - OPTIONS /api/auth/login - 127.0.0.1
+2025-12-09 18:45:48,304 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:48] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2025-12-09 18:45:48,446 - __main__ - INFO - POST /api/auth/login - 127.0.0.1
+2025-12-09 18:45:48,447 - utils.response_utils - INFO - POST /login - 127.0.0.1
+2025-12-09 18:45:48,596 - utils.AuthUtils - INFO - Access token created for user: hirusdn2000@gmail.com
+2025-12-09 18:45:48,596 - api.auth_api - INFO - User logged in: hirusdn2000@gmail.com
+2025-12-09 18:45:48,598 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:48] "POST /api/auth/login HTTP/1.1" 200 -
+2025-12-09 18:45:48,749 - __main__ - INFO - OPTIONS /api/chat/chats - 127.0.0.1
+2025-12-09 18:45:48,753 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:48] "OPTIONS /api/chat/chats?limit=50 HTTP/1.1" 200 -
+2025-12-09 18:45:48,996 - __main__ - INFO - OPTIONS /api/chat/stats - 127.0.0.1
+2025-12-09 18:45:48,998 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:48] "OPTIONS /api/chat/stats?days=7 HTTP/1.1" 200 -
+2025-12-09 18:45:48,999 - __main__ - INFO - OPTIONS /api/chat/chats - 127.0.0.1
+2025-12-09 18:45:49,001 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:49] "OPTIONS /api/chat/chats?limit=50 HTTP/1.1" 200 -
+2025-12-09 18:45:49,003 - __main__ - INFO - OPTIONS /api/chat/stats - 127.0.0.1
+2025-12-09 18:45:49,009 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:49] "OPTIONS /api/chat/stats?days=7 HTTP/1.1" 200 -
+2025-12-09 18:45:49,075 - __main__ - INFO - GET /api/chat/chats - 127.0.0.1
+2025-12-09 18:45:49,076 - utils.AuthUtils - INFO - User authenticated: hirusdn2000@gmail.com
+2025-12-09 18:45:49,077 - utils.response_utils - INFO - GET /chats - 127.0.0.1
+2025-12-09 18:45:49,108 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:49] "GET /api/chat/chats?limit=50 HTTP/1.1" 200 -
+2025-12-09 18:45:49,313 - __main__ - INFO - GET /api/chat/stats - 127.0.0.1
+2025-12-09 18:45:49,314 - utils.AuthUtils - INFO - User authenticated: hirusdn2000@gmail.com
+2025-12-09 18:45:49,315 - utils.response_utils - INFO - GET /stats - 127.0.0.1
+2025-12-09 18:45:49,361 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:49] "GET /api/chat/stats?days=7 HTTP/1.1" 200 -
+2025-12-09 18:45:49,424 - __main__ - INFO - GET /api/chat/chats - 127.0.0.1
+2025-12-09 18:45:49,425 - utils.AuthUtils - INFO - User authenticated: hirusdn2000@gmail.com
+2025-12-09 18:45:49,426 - utils.response_utils - INFO - GET /chats - 127.0.0.1
+2025-12-09 18:45:49,429 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:49] "GET /api/chat/chats?limit=50 HTTP/1.1" 200 -
+2025-12-09 18:45:49,679 - __main__ - INFO - GET /api/chat/stats - 127.0.0.1
+2025-12-09 18:45:49,680 - utils.AuthUtils - INFO - User authenticated: hirusdn2000@gmail.com
+2025-12-09 18:45:49,681 - utils.response_utils - INFO - GET /stats - 127.0.0.1
+2025-12-09 18:45:49,685 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:45:49] "GET /api/chat/stats?days=7 HTTP/1.1" 200 -
+2025-12-09 18:46:03,399 - __main__ - INFO - OPTIONS /api/chat/chat - 127.0.0.1
+2025-12-09 18:46:03,400 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:46:03] "OPTIONS /api/chat/chat HTTP/1.1" 200 -
+2025-12-09 18:46:03,649 - __main__ - INFO - POST /api/chat/chat - 127.0.0.1
+2025-12-09 18:46:03,650 - utils.AuthUtils - INFO - User authenticated: hirusdn2000@gmail.com
+2025-12-09 18:46:03,651 - utils.response_utils - INFO - POST /chat - 127.0.0.1
+2025-12-09 18:46:03,652 - api.chat_api - INFO - Chat - User: 241d71ef-2d44-4c60-af89-decb1d4ff981, Session: 3, Query: hi...
+2025-12-09 18:46:04,166 - utils.token_manager - INFO - Context truncated to 716 tokens (limit: 3398)
+2025-12-09 18:46:05,234 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-09 18:46:05,304 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:46:05] "POST /api/chat/chat HTTP/1.1" 200 -
+2025-12-09 18:46:05,319 - __main__ - INFO - OPTIONS /api/chat/chats - 127.0.0.1
+2025-12-09 18:46:05,345 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:46:05] "OPTIONS /api/chat/chats?limit=50 HTTP/1.1" 200 -
+2025-12-09 18:46:05,632 - __main__ - INFO - OPTIONS /api/chat/stats - 127.0.0.1
+2025-12-09 18:46:05,633 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:46:05] "OPTIONS /api/chat/stats?days=7 HTTP/1.1" 200 -
+2025-12-09 18:46:05,662 - __main__ - INFO - GET /api/chat/chats - 127.0.0.1
+2025-12-09 18:46:05,663 - utils.AuthUtils - INFO - User authenticated: hirusdn2000@gmail.com
+2025-12-09 18:46:05,664 - utils.response_utils - INFO - GET /chats - 127.0.0.1
+2025-12-09 18:46:05,667 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:46:05] "GET /api/chat/chats?limit=50 HTTP/1.1" 200 -
+2025-12-09 18:46:05,947 - __main__ - INFO - GET /api/chat/stats - 127.0.0.1
+2025-12-09 18:46:05,948 - utils.AuthUtils - INFO - User authenticated: hirusdn2000@gmail.com
+2025-12-09 18:46:05,949 - utils.response_utils - INFO - GET /stats - 127.0.0.1
+2025-12-09 18:46:05,952 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:46:05] "GET /api/chat/stats?days=7 HTTP/1.1" 200 -
+2025-12-09 18:48:35,528 - __main__ - INFO - POST /api/auth/signin - 127.0.0.1
+2025-12-09 18:48:35,529 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:48:35] "[33mPOST /api/auth/signin HTTP/1.1[0m" 404 -
+2025-12-09 18:49:21,107 - __main__ - INFO - POST /api/auth/login - 127.0.0.1
+2025-12-09 18:49:21,107 - utils.response_utils - INFO - POST /login - 127.0.0.1
+2025-12-09 18:49:21,269 - utils.AuthUtils - INFO - Access token created for user: hirusdn2000@gmail.com
+2025-12-09 18:49:21,269 - api.auth_api - INFO - User logged in: hirusdn2000@gmail.com
+2025-12-09 18:49:21,271 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:49:21] "POST /api/auth/login HTTP/1.1" 200 -
+2025-12-09 18:49:38,964 - __main__ - INFO - GET /api/upload/status - 127.0.0.1
+2025-12-09 18:49:38,965 - utils.response_utils - INFO - GET /upload/status - 127.0.0.1
+2025-12-09 18:49:38,968 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:49:38] "GET /api/upload/status HTTP/1.1" 200 -
+2025-12-09 19:02:41,126 - werkzeug - INFO -  * Detected change in 'C:\\Users\\hiru\\Desktop\\mini project\\chatbot\\api\\auth_api.py', reloading
+2025-12-09 19:02:43,656 - werkzeug - INFO -  * Restarting with stat
+2025-12-09 19:03:06,076 - utils.AuthUtils - INFO - AuthUtils initialized
+2025-12-09 19:03:06,077 - __main__ - INFO - Authentication initialized
+2025-12-09 19:03:06,142 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:03:06,148 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:03:06,165 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:03:06,196 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:03:06,197 - __main__ - INFO - Database manager initialized
+2025-12-09 19:03:06,198 - __main__ - INFO - Initializing E-commerce RAG system...
+2025-12-09 19:03:06,779 - core.rag_system - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-09 19:03:06,780 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-09 19:03:29,027 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-09 19:03:29,031 - core.rag_system - INFO - Embedding model loaded with dimension: 384
+2025-12-09 19:03:29,058 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:03:29,065 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:03:29,093 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:03:29,132 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:03:29,138 - core.rag_system - INFO - Loaded cached KB with 18 chunks
+2025-12-09 19:03:29,140 - __main__ - INFO - RAG system initialized successfully
+2025-12-09 19:03:29,143 - __main__ - INFO - System stats: {'total_chunks': 18, 'faiss_index_size': 18, 'embedding_dimension': 384, 'embedding_model': 'all-MiniLM-L6-v2', 'llm_model': 'llama-3.1-8b-instant', 'database_connected': True, 'max_context_tokens': 4000, 'system_type': 'E-commerce Customer Support'}
+2025-12-09 19:03:29,277 - __main__ - INFO - Registered auth blueprint
+2025-12-09 19:03:29,299 - __main__ - INFO - Registered chat blueprint
+2025-12-09 19:03:29,306 - __main__ - INFO - Registered health blueprint
+2025-12-09 19:03:29,396 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 19:03:29,427 - werkzeug - INFO -  * Debugger PIN: 596-190-815
+2025-12-09 19:03:33,608 - werkzeug - INFO -  * Detected change in 'C:\\Users\\hiru\\Desktop\\mini project\\chatbot\\api\\auth_api.py', reloading
+2025-12-09 19:03:37,137 - werkzeug - INFO -  * Restarting with stat
+2025-12-09 19:04:03,830 - utils.AuthUtils - INFO - AuthUtils initialized
+2025-12-09 19:04:03,831 - __main__ - INFO - Authentication initialized
+2025-12-09 19:04:03,881 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:04:03,887 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:04:03,906 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:04:03,940 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:04:03,941 - __main__ - INFO - Database manager initialized
+2025-12-09 19:04:03,942 - __main__ - INFO - Initializing E-commerce RAG system...
+2025-12-09 19:04:04,732 - core.rag_system - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-09 19:04:04,735 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-09 19:04:20,700 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-09 19:04:20,704 - core.rag_system - INFO - Embedding model loaded with dimension: 384
+2025-12-09 19:04:20,718 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:04:20,731 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:04:20,749 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:04:20,824 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:04:20,864 - core.rag_system - INFO - Loaded cached KB with 18 chunks
+2025-12-09 19:04:20,945 - __main__ - INFO - RAG system initialized successfully
+2025-12-09 19:04:20,964 - __main__ - INFO - System stats: {'total_chunks': 18, 'faiss_index_size': 18, 'embedding_dimension': 384, 'embedding_model': 'all-MiniLM-L6-v2', 'llm_model': 'llama-3.1-8b-instant', 'database_connected': True, 'max_context_tokens': 4000, 'system_type': 'E-commerce Customer Support'}
+2025-12-09 19:04:21,094 - __main__ - INFO - Registered auth blueprint
+2025-12-09 19:04:21,101 - __main__ - INFO - Registered chat blueprint
+2025-12-09 19:04:21,107 - __main__ - INFO - Registered health blueprint
+2025-12-09 19:04:21,168 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 19:04:21,203 - werkzeug - INFO -  * Debugger PIN: 596-190-815
+2025-12-09 19:05:40,535 - werkzeug - INFO -  * Detected change in 'C:\\Users\\hiru\\Desktop\\mini project\\chatbot\\api\\health_api.py', reloading
+2025-12-09 19:05:43,905 - werkzeug - INFO -  * Restarting with stat
+2025-12-09 19:06:21,574 - utils.AuthUtils - INFO - AuthUtils initialized
+2025-12-09 19:06:21,585 - __main__ - INFO - Authentication initialized
+2025-12-09 19:06:21,651 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:06:21,667 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:06:21,689 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:06:21,724 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:06:21,725 - __main__ - INFO - Database manager initialized
+2025-12-09 19:06:21,733 - __main__ - INFO - Initializing E-commerce RAG system...
+2025-12-09 19:06:22,640 - core.rag_system - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-09 19:06:22,641 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-09 19:06:40,908 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-09 19:06:40,912 - core.rag_system - INFO - Embedding model loaded with dimension: 384
+2025-12-09 19:06:40,924 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:06:40,937 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:06:40,956 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:06:40,990 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:06:40,992 - core.rag_system - INFO - Loaded cached KB with 18 chunks
+2025-12-09 19:06:40,993 - __main__ - INFO - RAG system initialized successfully
+2025-12-09 19:06:40,993 - __main__ - INFO - System stats: {'total_chunks': 18, 'faiss_index_size': 18, 'embedding_dimension': 384, 'embedding_model': 'all-MiniLM-L6-v2', 'llm_model': 'llama-3.1-8b-instant', 'database_connected': True, 'max_context_tokens': 4000, 'system_type': 'E-commerce Customer Support'}
+2025-12-09 19:06:41,051 - __main__ - INFO - Registered auth blueprint
+2025-12-09 19:06:41,063 - __main__ - INFO - Registered chat blueprint
+2025-12-09 19:06:41,070 - __main__ - INFO - Registered health blueprint
+2025-12-09 19:06:41,227 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 19:06:41,264 - werkzeug - INFO -  * Debugger PIN: 596-190-815
+2025-12-09 19:06:48,768 - werkzeug - INFO -  * Detected change in 'C:\\Users\\hiru\\Desktop\\mini project\\chatbot\\api\\upload_api.py', reloading
+2025-12-09 19:06:51,592 - werkzeug - INFO -  * Restarting with stat
+2025-12-09 19:07:13,956 - utils.AuthUtils - INFO - AuthUtils initialized
+2025-12-09 19:07:13,957 - __main__ - INFO - Authentication initialized
+2025-12-09 19:07:13,993 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:07:14,195 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:07:14,216 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:07:14,379 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:07:14,379 - __main__ - INFO - Database manager initialized
+2025-12-09 19:07:14,380 - __main__ - INFO - Initializing E-commerce RAG system...
+2025-12-09 19:07:15,105 - core.rag_system - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-09 19:07:15,107 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-09 19:07:31,108 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-09 19:07:31,112 - core.rag_system - INFO - Embedding model loaded with dimension: 384
+2025-12-09 19:07:31,132 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:07:31,145 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:07:31,165 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:07:31,201 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:07:31,206 - core.rag_system - INFO - Loaded cached KB with 18 chunks
+2025-12-09 19:07:31,207 - __main__ - INFO - RAG system initialized successfully
+2025-12-09 19:07:31,209 - __main__ - INFO - System stats: {'total_chunks': 18, 'faiss_index_size': 18, 'embedding_dimension': 384, 'embedding_model': 'all-MiniLM-L6-v2', 'llm_model': 'llama-3.1-8b-instant', 'database_connected': True, 'max_context_tokens': 4000, 'system_type': 'E-commerce Customer Support'}
+2025-12-09 19:07:31,230 - __main__ - INFO - Registered auth blueprint
+2025-12-09 19:07:31,242 - __main__ - INFO - Registered chat blueprint
+2025-12-09 19:07:31,249 - __main__ - INFO - Registered health blueprint
+2025-12-09 19:07:31,317 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 19:07:31,380 - werkzeug - INFO -  * Debugger PIN: 596-190-815
+2025-12-09 19:08:43,851 - werkzeug - INFO -  * Detected change in 'C:\\Users\\hiru\\Desktop\\mini project\\chatbot\\core\\rag_system.py', reloading
+2025-12-09 19:08:47,318 - werkzeug - INFO -  * Restarting with stat
+2025-12-09 19:09:09,484 - utils.AuthUtils - INFO - AuthUtils initialized
+2025-12-09 19:09:09,484 - __main__ - INFO - Authentication initialized
+2025-12-09 19:09:09,520 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:09:09,532 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:09:09,545 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:09:09,573 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:09:09,574 - __main__ - INFO - Database manager initialized
+2025-12-09 19:09:09,574 - __main__ - INFO - Initializing E-commerce RAG system...
+2025-12-09 19:09:11,224 - core.rag_system - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-09 19:09:11,247 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-09 19:09:29,865 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-09 19:09:29,876 - core.rag_system - INFO - Embedding model loaded with dimension: 384
+2025-12-09 19:09:29,901 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:09:29,919 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:09:29,943 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:09:29,976 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:09:29,983 - core.rag_system - INFO - Loaded cached KB with 18 chunks
+2025-12-09 19:09:29,986 - __main__ - INFO - RAG system initialized successfully
+2025-12-09 19:09:29,988 - __main__ - INFO - System stats: {'total_chunks': 18, 'faiss_index_size': 18, 'embedding_dimension': 384, 'embedding_model': 'all-MiniLM-L6-v2', 'llm_model': 'llama-3.1-8b-instant', 'database_connected': True, 'max_context_tokens': 4000, 'system_type': 'E-commerce Customer Support'}
+2025-12-09 19:09:30,012 - __main__ - INFO - Registered auth blueprint
+2025-12-09 19:09:30,033 - __main__ - INFO - Registered chat blueprint
+2025-12-09 19:09:30,041 - __main__ - INFO - Registered health blueprint
+2025-12-09 19:09:30,425 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 19:09:30,461 - werkzeug - INFO -  * Debugger PIN: 596-190-815
+2025-12-09 19:09:44,085 - werkzeug - INFO -  * Detected change in 'C:\\Users\\hiru\\Desktop\\mini project\\chatbot\\database\\manager.py', reloading
+2025-12-09 19:09:46,824 - werkzeug - INFO -  * Restarting with stat
+2025-12-09 19:10:15,783 - utils.AuthUtils - INFO - AuthUtils initialized
+2025-12-09 19:10:15,784 - __main__ - INFO - Authentication initialized
+2025-12-09 19:10:15,861 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:10:15,873 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:10:15,899 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:10:15,933 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:10:15,936 - __main__ - INFO - Database manager initialized
+2025-12-09 19:10:15,945 - __main__ - INFO - Initializing E-commerce RAG system...
+2025-12-09 19:10:17,113 - core.rag_system - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-09 19:10:17,118 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-09 19:10:35,500 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-09 19:10:35,506 - core.rag_system - INFO - Embedding model loaded with dimension: 384
+2025-12-09 19:10:35,526 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:10:35,533 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:10:35,558 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:10:35,594 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:10:35,599 - core.rag_system - INFO - Loaded cached KB with 18 chunks
+2025-12-09 19:10:35,601 - __main__ - INFO - RAG system initialized successfully
+2025-12-09 19:10:35,603 - __main__ - INFO - System stats: {'total_chunks': 18, 'faiss_index_size': 18, 'embedding_dimension': 384, 'embedding_model': 'all-MiniLM-L6-v2', 'llm_model': 'llama-3.1-8b-instant', 'database_connected': True, 'max_context_tokens': 4000, 'system_type': 'E-commerce Customer Support'}
+2025-12-09 19:10:35,624 - __main__ - INFO - Registered auth blueprint
+2025-12-09 19:10:35,639 - __main__ - INFO - Registered chat blueprint
+2025-12-09 19:10:35,647 - __main__ - INFO - Registered health blueprint
+2025-12-09 19:10:35,756 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 19:10:35,820 - werkzeug - INFO -  * Debugger PIN: 596-190-815
+2025-12-09 19:10:40,330 - werkzeug - INFO -  * Detected change in 'C:\\Users\\hiru\\Desktop\\mini project\\chatbot\\utils\\flaskapp.py', reloading
+2025-12-09 19:10:42,771 - werkzeug - INFO -  * Restarting with stat
+2025-12-09 19:11:04,885 - utils.AuthUtils - INFO - AuthUtils initialized
+2025-12-09 19:11:04,885 - __main__ - INFO - Authentication initialized
+2025-12-09 19:11:04,927 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:11:04,955 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:11:04,975 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:11:05,740 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:11:05,740 - __main__ - INFO - Database manager initialized
+2025-12-09 19:11:05,741 - __main__ - INFO - Initializing E-commerce RAG system...
+2025-12-09 19:11:06,325 - core.rag_system - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-09 19:11:06,327 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-09 19:11:23,459 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-09 19:11:23,463 - core.rag_system - INFO - Embedding model loaded with dimension: 384
+2025-12-09 19:11:23,481 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:11:23,494 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:11:23,512 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:11:23,542 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:11:23,544 - core.rag_system - INFO - Loaded cached KB with 18 chunks
+2025-12-09 19:11:23,545 - __main__ - INFO - RAG system initialized successfully
+2025-12-09 19:11:23,545 - __main__ - INFO - System stats: {'total_chunks': 18, 'faiss_index_size': 18, 'embedding_dimension': 384, 'embedding_model': 'all-MiniLM-L6-v2', 'llm_model': 'llama-3.1-8b-instant', 'database_connected': True, 'max_context_tokens': 4000, 'system_type': 'E-commerce Customer Support'}
+2025-12-09 19:11:23,559 - __main__ - INFO - Registered auth blueprint
+2025-12-09 19:11:23,566 - __main__ - INFO - Registered chat blueprint
+2025-12-09 19:11:23,572 - __main__ - INFO - Registered health blueprint
+2025-12-09 19:11:23,623 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 19:11:23,652 - werkzeug - INFO -  * Debugger PIN: 596-190-815
+2025-12-09 19:11:31,928 - werkzeug - INFO -  * Detected change in 'C:\\Users\\hiru\\Desktop\\mini project\\chatbot\\utils\\flaskapp.py', reloading
+2025-12-09 19:11:34,359 - werkzeug - INFO -  * Restarting with stat
+2025-12-09 19:12:09,181 - utils.AuthUtils - INFO - AuthUtils initialized
+2025-12-09 19:12:09,182 - __main__ - INFO - Authentication initialized
+2025-12-09 19:12:09,237 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:12:09,243 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:12:09,264 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:12:09,297 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:12:09,305 - __main__ - INFO - Database manager initialized
+2025-12-09 19:12:09,306 - __main__ - INFO - Initializing E-commerce RAG system...
+2025-12-09 19:12:10,957 - core.rag_system - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-09 19:12:10,963 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-09 19:12:31,147 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-09 19:12:31,154 - core.rag_system - INFO - Embedding model loaded with dimension: 384
+2025-12-09 19:12:31,186 - database.manager - INFO - Connected to MySQL server
+2025-12-09 19:12:31,199 - database.manager - INFO - Database `ecommerce_chatbot` ensured
+2025-12-09 19:12:31,218 - database.manager - INFO - Connected to database `ecommerce_chatbot`
+2025-12-09 19:12:31,252 - database.manager - INFO - Database tables setup complete
+2025-12-09 19:12:31,277 - core.rag_system - INFO - Loaded cached KB with 18 chunks
+2025-12-09 19:12:31,286 - __main__ - INFO - RAG system initialized successfully
+2025-12-09 19:12:31,287 - __main__ - INFO - System stats: {'total_chunks': 18, 'faiss_index_size': 18, 'embedding_dimension': 384, 'embedding_model': 'all-MiniLM-L6-v2', 'llm_model': 'llama-3.1-8b-instant', 'database_connected': True, 'max_context_tokens': 4000, 'system_type': 'E-commerce Customer Support'}
+2025-12-09 19:12:31,325 - __main__ - INFO - Registered auth blueprint
+2025-12-09 19:12:31,379 - __main__ - INFO - Registered chat blueprint
+2025-12-09 19:12:31,392 - __main__ - INFO - Registered health blueprint
+2025-12-09 19:12:32,166 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 19:12:32,235 - werkzeug - INFO -  * Debugger PIN: 596-190-815
+2025-12-09 19:13:01,526 - werkzeug - INFO -  * Detected change in 'C:\\Users\\hiru\\Desktop\\mini project\\chatbot\\utils\\text_chunker.py', reloading

@@ -1,5 +1,5 @@
 """
-Configuration settings for E-commerce Customer Support Chatbot.
+Configuration settings
 """
 import os
 from typing import Optional

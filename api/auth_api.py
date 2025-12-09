@@ -25,7 +25,6 @@ def validate_email(email: str) -> bool:
 def validate_password(password: str) -> tuple:
     """
     Validate password strength.
-    Returns: (is_valid, error_message)
     """
     if len(password) < 8:
         return False, "Password must be at least 8 characters long"
@@ -275,13 +274,11 @@ def update_profile():
             return create_error_response("Request body must be JSON", 400)
         
         # For now, we only allow full_name updates
-        # In production, implement proper update logic in DatabaseManager
         full_name = data.get('full_name', '').strip()
         
         if full_name and len(full_name) > 255:
             return create_error_response("Full name too long (max 255 characters)", 400)
         
-        # Note: Implement actual update in DatabaseManager.update_user()
         logger.info(f"Profile update requested for user: {user['email']}")
         
         return create_success_response({
@@ -334,7 +331,6 @@ def change_password():
         if old_password == new_password:
             return create_error_response("New password must be different from current password", 400)
         
-        # Note: Implement actual password update in DatabaseManager.update_password()
         logger.info(f"Password change requested for user: {user['email']}")
         
         return create_success_response({

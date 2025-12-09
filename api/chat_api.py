@@ -252,7 +252,7 @@ def delete_chat_session(session_id):
         return create_error_response("Database not available", 503)
     
     try:
-        # Delete session (includes user ownership check)
+        # Delete session
         success = current_app.db_manager.delete_chat_session(session_id, user_id)
         
         if success:

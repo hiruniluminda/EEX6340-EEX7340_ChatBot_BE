@@ -1,7 +1,7 @@
 """
 PDF text extraction utilities.
 """
-import fitz  # PyMuPDF
+import fitz
 from typing import Optional
 import logging
 
@@ -24,7 +24,7 @@ def extract_text_from_pdf(file_path: str) -> str:
         with fitz.open(file_path) as doc:
             for page_num, page in enumerate(doc):
                 page_text = page.get_text()
-                if page_text.strip():  # Only add non-empty pages
+                if page_text.strip():
                     text += f"\n--- Page {page_num + 1} ---\n"
                     text += page_text
                     

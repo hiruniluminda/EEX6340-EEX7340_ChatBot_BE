@@ -60,31 +60,6 @@ def service_info():
             "Chat session management"
         ],
         "api_version": "v1",
-        "supported_endpoints": {
-            "authentication": [
-                "POST /api/auth/signup - Register new user",
-                "POST /api/auth/login - Login user",
-                "POST /api/auth/verify-token - Verify token",
-                "POST /api/auth/refresh-token - Refresh token",
-                "GET /api/auth/profile - Get user profile",
-                "PUT /api/auth/profile - Update profile",
-                "POST /api/auth/change-password - Change password",
-                "POST /api/auth/logout - Logout user"
-            ],
-            "chat": [
-                "POST /api/chat/chat - Send customer query",
-                "GET /api/chat/chats - Get all sessions",
-                "POST /api/chat/chats - Create new session",
-                "GET /api/chat/chats/<id> - Get session history",
-                "DELETE /api/chat/chats/<id> - Delete session",
-                "GET /api/chat/chats/<id>/export - Export session",
-                "GET /api/chat/stats - Get user statistics"
-            ],
-            "health": [
-                "GET /api/health - Health check",
-                "GET /api/info - Service information"
-            ]
-        }
     }, "Service information retrieved")
 
 

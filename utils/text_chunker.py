@@ -218,8 +218,8 @@ class TextChunker:
         text = re.sub(r'\n--- Page \d+ ---\n', '\n\n', text)
         
         # Fix common PDF extraction issues
-        text = re.sub(r'([a-z])([A-Z])', r'\1 \2', text)  # Add space between lowercase and uppercase
-        text = re.sub(r'(\.)([A-Z])', r'\1 \2', text)    # Add space after period if missing
+        text = re.sub(r'([a-z])([A-Z])', r'\1 \2', text) 
+        text = re.sub(r'(\.)([A-Z])', r'\1 \2', text)    
         
         # Remove excessive newlines but preserve paragraph breaks
         text = re.sub(r'\n{3,}', '\n\n', text)
